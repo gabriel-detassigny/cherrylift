@@ -13,7 +13,7 @@
   },
   "require-dev": {
     "automattic/vipwpcs": "^3.0",
-    "brain/monkey": "^2.6",
+    "brain/monkey": "^2.8",
     "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
     "php-stubs/wordpress-stubs": "~6.9.0",
     "php-stubs/wp-cli-stubs": "^2.12",
