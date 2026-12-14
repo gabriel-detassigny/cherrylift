@@ -15,7 +15,7 @@
     "automattic/vipwpcs": "^3.0",
     "brain/monkey": "^2.8",
     "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-    "php-stubs/wordpress-stubs": "~6.9.0",
+    "php-stubs/wordpress-stubs": "~6.9.12",
     "php-stubs/wp-cli-stubs": "^2.12",
     "phpcompatibility/phpcompatibility-wp": "^2.1",
     "phpstan/extension-installer": "^1.4",
@@ -23,7 +23,7 @@
     "szepeviktor/phpstan-wordpress": "^2.0",
     "wp-cli/i18n-command": "^2.7",
     "wp-coding-standards/wpcs": "^3.1",
-    "wp-phpunit/wp-phpunit": "^7.1",
+    "wp-phpunit/wp-phpunit": "^7.2",
     "yoast/phpunit-polyfills": "^4.0"
   },
   "autoload": {
